@@ -141,6 +141,8 @@ Note : Claude Code n'utilise pas `~/.agents/skills/`. Pour rendre Boileau aussi 
 
 ## Utilisation
 
+Pour essayer la boucle repérage, réécriture et audit sans cloner le dépôt ni configurer d'agent local, vous pouvez [exécuter Boileau dans le navigateur](https://socialistic.ai/fr/skill/boileau-ca237a?utm_source=github&utm_medium=readme&utm_campaign=20261206-non-english-novel-writing&utm_content=hyperlink) à partir d'un texte collé ou d'un fichier.
+
 Trois façons de l'invoquer :
 
 **1. Demande directe**
