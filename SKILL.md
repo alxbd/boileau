@@ -1,6 +1,5 @@
 ---
 name: boileau
-version: 0.1.0
 description: Repère et corrige les marques d'écriture par IA dans un texte en français. À utiliser quand l'utilisateur demande d'humaniser un texte en français, de le relire, de retirer les tics IA, ou dit qu'un texte « sonne IA » / « sonne ChatGPT » / « fait IA ».
 allowed-tools:
   - Read
